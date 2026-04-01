@@ -1,5 +1,7 @@
+
 # todo-list
-A user-friendly To-Do List app that allows adding, editing, deleting, and tracking tasks to improve productivity.
+
+# To-Do-list A user-friendly To-Do List app that allows adding, editing, deleting, and tracking tasks to improve productivity.
 
 ## 🚀 Features
 
@@ -18,3 +20,4 @@ A user-friendly To-Do List app that allows adding, editing, deleting, and tracki
 ## 🎯 Purpose
 
 Built to practice frontend development and basic task management functionality.
+
